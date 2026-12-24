@@ -38,14 +38,14 @@ indicators, and more.
   Instrument Control Toolbox style connections are also handled).
 - A smart robot car fitted with an HC-05 Bluetooth module, paired with
   your computer.
-- Icon images (see [ICONS/README.md](ICONS/README.md)). The GUI still
-  opens without them, but buttons will show text only.
+- Icon images are included in the `ICONS/` folder
+  (see [ICONS/README.md](ICONS/README.md)).
 
 ## How to run
 
 1. Pair the HC-05 module with your computer over Bluetooth.
-2. Put `Robot.m` and the icon images in the same folder
-   (icons may also go in `ICONS/`, `Icons/`, or `Button/` subfolders).
+2. Keep `Robot.m` and the `ICONS/` folder together (the code also checks
+   the same folder, `Icons/`, and `Button/`).
 3. In MATLAB, open that folder and run:
 
    ```matlab
@@ -103,8 +103,7 @@ handle these commands:
 smart-robot-car-gui-matlab/
 ├── Robot.m          Main GUI application (run this)
 ├── README.md        This file
-└── ICONS/
-    └── README.md    List of icon images the GUI looks for
+└── ICONS/           Button and status-light icon images
 ```
 
 ## Notes
