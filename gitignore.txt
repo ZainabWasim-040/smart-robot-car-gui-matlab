@@ -1,0 +1,15 @@
+# MATLAB autosave / temporary files
+*.asv
+*.m~
+*.autosave
+slprj/
+sccprj/
+codegen/
+
+# Screenshot the app saves on startup
+car.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
